@@ -1,0 +1,8 @@
+Flask
+Werkzeug
+pdfplumber
+pandas
+openpyxl
+PyPDF2
+pillow
+numpy
